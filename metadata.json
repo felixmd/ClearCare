@@ -1,0 +1,7 @@
+{
+  "name": "ClearCare",
+  "description": "A compassionate healthcare companion simplifying hospital discharge instructions for caregivers and patients.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
