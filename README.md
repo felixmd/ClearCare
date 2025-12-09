@@ -59,17 +59,17 @@ graph TD
     end
 
     %% Flows
-    Client -->|Upload Image| G_Vision
-    Client -->|Chat Context + User Query| G_Reasoning
-    Client -->|Medication Photo| G_Fast
-    Client -->|Text-to-Speech| G_Audio
-    Client -->|Voice Input (Blob)| G_Audio
+    Client -->|"Upload Image"| G_Vision
+    Client -->|"Chat Context + User Query"| G_Reasoning
+    Client -->|"Medication Photo"| G_Fast
+    Client -->|"Text-to-Speech"| G_Audio
+    Client -->|"Voice Input (Blob)"| G_Audio
 
     %% Data Flow
-    G_Vision -->|JSON Structure| Client
-    G_Reasoning -->|Plain Text Answer| Client
-    G_Fast -->|Safety Verdict JSON| Client
-    G_Audio -->|PCM Byte Stream| Client
+    G_Vision -->|"JSON Structure"| Client
+    G_Reasoning -->|"Plain Text Answer"| Client
+    G_Fast -->|"Safety Verdict JSON"| Client
+    G_Audio -->|"PCM Byte Stream"| Client
 ```
 
 ### Model Selection Strategy
