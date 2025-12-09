@@ -49,13 +49,13 @@ ClearCare is built on a modern React stack, leveraging the **Google GenAI SDK** 
 
 ```mermaid
 graph TD
-    Client[React Frontend (Vite)]
+    Client["React Frontend (Vite)"]
     
     subgraph "Google Cloud / Gemini API"
-        G_Vision[Gemini 3 Pro Vision]
-        G_Reasoning[Gemini 3 Pro]
-        G_Fast[Gemini 2.5 Flash]
-        G_Audio[Gemini TTS / ASR]
+        G_Vision["Gemini 3 Pro Vision"]
+        G_Reasoning["Gemini 3 Pro"]
+        G_Fast["Gemini 2.5 Flash"]
+        G_Audio["Gemini TTS / ASR"]
     end
 
     %% Flows
